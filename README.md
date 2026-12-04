@@ -3,9 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=ilianamexi&label=PROFILE%20VIEWS&color=0e75b6&style=flat" alt="Profile Views" />
-  <img src="https://img.shields.io/github/stars/ilianamexi?label=STARS&color=eab308&style=flat" alt="Stars" />
-  <img src="https://img.shields.io/github/followers/ilianamexi?label=FOLLOWERS&color=22c55e&style=flat" alt="Followers" />
+  <img src="https://i.pinimg.com/originals/e4/26/70/e426702edf874b181aced1e2fa5c5cde.gif" width="550" alt="Girly Cute Coding"/>
 </p>
 
 ### Hi 👋, I'm Iliana Mexi. Researcher & M.Sc. Student (UTH)
