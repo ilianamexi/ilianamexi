@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://media.giphy.com/media/26tn33aiTi1jkl6H6/giphy.gif" width="550" alt="Cozy Coding Setup"/>
+  <img src="https://i.pinimg.com/originals/e4/26/70/e426702edf874b181aced1e2fa5c5cde.gif" width="550" alt="Girly Cute Coding"/>
 </p>
 
 ### Hi 👋, I'm Iliana Mexi. Researcher & M.Sc. Student (UTH)
