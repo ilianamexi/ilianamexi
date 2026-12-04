@@ -4,7 +4,7 @@
 ### Hi 👋, I'm Iliana Mexi. Researcher & M.Sc. Student (UTH)
 
 - 🔭 I’m currently pursuing my **M.Sc. in Informatics and Computational Biomedicine** (*Computational Medicine & Biology*)
-- 🧬 Researching **AI in Healthcare**, **Pharmacovigilance (GNNs & BioBERT)**, **Edge AI**, and **Bioinformatics**
+- 🧬 Researching **AI in Healthcare**, **Machine Learning**, **Data Minning**, **Pharmacovigilance (GNNs & BioBERT)**, **Edge AI**, and **Bioinformatics**
 - 👨‍💻 All of my projects are available at [https://github.com/ilianamexi?tab=repositories](https://github.com/ilianamexi?tab=repositories)
 - 🌐 Portfolio & CV: [https://ilianamexi.github.io](https://ilianamexi.github.io)
 - 📫 How to reach me: **[ilianamexi@gmail.com](mailto:ilianamexi@gmail.com)**
